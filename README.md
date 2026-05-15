@@ -1,4 +1,4 @@
-# SHM for Aircraft — Digital Twin + Lamb Wave Detection
+# SHM for Aircraft & Spacecraft — Digital Twin + Lamb Wave Detection
 
 This project implements a complete Structural Health Monitoring (SHM) pipeline for aircraft panels using:
 
