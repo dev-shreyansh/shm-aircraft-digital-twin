@@ -1,11 +1,4 @@
 """
-╔══════════════════════════════════════════════════════════════════╗
-║         SHM FOR AIRCRAFT — COMPLETE SIGNAL PROCESSING PIPELINE  ║
-║         Team: Sripradeep Nekkanti, Shubhanshu Singh Patel       ║
-║               Tanishq Katoch, Shreyansh Gaur                    ║
-║         Date: March 4, 2026                                     ║
-╚══════════════════════════════════════════════════════════════════╝
-
 HOW TO RUN:
     1. Install dependencies:  pip install numpy scipy matplotlib
     2. Run this file:         python main.py
